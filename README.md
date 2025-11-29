@@ -1,0 +1,1 @@
+Harsh Ingle is an Aerospace Engineering student at Vellore Institute of Technology , currently maintaining a CGPA of 8.32. He possesses strong technical skills in CAD/CAE tools like Fusion 360, SolidWorks, CATIA, AutoCAD, and ANSYS , along with programming knowledge in JAVA and Embedded C.
